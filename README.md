@@ -343,13 +343,6 @@ Sales Std Dev         = STDEVX.P(vehicle_sales_clean, vehicle_sales_clean[sellin
 
 ---
 
-## 🙏 Acknowledgements
-
-- Dataset: [Vehicle Sales Data](https://www.kaggle.com/datasets/syedanwarafridi/vehicle-sales-data) by Syed Anwar on Kaggle
-- Analysis methodology inspired by real-world automotive auction market research
-
----
-
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jatin-kumar-053b1a298/)
